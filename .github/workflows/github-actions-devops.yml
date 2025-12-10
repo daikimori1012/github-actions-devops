@@ -1,5 +1,5 @@
 #WFの名前を定義
-name: Show Files on Push
+name: Test Workflow
 
 #WFのタイミング：手動
 on:
