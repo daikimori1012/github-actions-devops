@@ -10,12 +10,11 @@ jobs:
   hello:
   #ランナー：ジョブをどの環境で実行するか（ubuntsu）
   runs-on: ubuntu-latest
-
 #ジョブで実行される処理の手順を定義
-steps:
-  #ステップ1：現在のブランチのコードをubuntsuの実行環境にダウンロードする。
-  name: Checkout repository
-  uses: actions/checkout@v4
-  #ステップ2：カレントディレクトリのファイルを一覧表示
-  name: list files
-  run: ls -la
+  steps:
+    #ステップ1：現在のブランチのコードをubuntsuの実行環境にダウンロードする。
+    name: Checkout repository
+    uses: actions/checkout@v4
+    #ステップ2：カレントディレクトリのファイルを一覧表示
+    name: list files
+    run: ls -la
